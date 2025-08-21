@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda para Estudiantes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        section {
+            margin-bottom: 50px;
+            text-align: center;
+            width: 100%;
+        }
+        h1, h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        button {
+            font-size: 1.5em;
+            padding: 15px 30px;
+            margin: 15px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #007BFF;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        button.back-btn {
+            background-color: #DC3545;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        button.back-btn:hover {
+            background-color: #c82333;
+        }
+        .trim-div {
+            display: none;
+            font-size: 1.2em;
+        }
+        .hidden {
+            display: none;
+        }
+        ul {
+            list-style-position: inside;
+            text-align: left;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <section id="inicio">
+        <h1>¿A qué año vas?</h1>
+        <button onclick="selectYear('year1')">1 Año</button>
+        <button onclick="selectYear('year2')">2 Año</button>
+        <button onclick="selectYear('year3')">3 Año</button>
+    </section>
+
+    <section id="year1" class="year-section hidden">
+        <h2>Elige una materia para 1 Año</h2>
+        <button onclick="selectSubject('year1-matematicas', 'year1')">Matemáticas</button>
+        <button onclick="selectSubject('year1-biologia', 'year1')">Biología</button>
+        <button onclick="selectSubject('year1-lengua', 'year1')">Lengua</button>
+        <button onclick="selectSubject('year1-historia', 'year1')">Historia</button>
+        <button onclick="selectSubject('year1-ingles', 'year1')">Inglés</button>
+        <br>
+        <button class="back-btn" onclick="backToInicio()">Volver al inicio</button>
+    </section>
+
+    <section id="year1-matematicas" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+
+
+        MATEMATICAS 1 AÑO
+        <h2>Matemáticas - 1 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Sistemas de numeración (egipcia, romana, arábiga) y lectura/escritura de números</li>
+                <li>Descomposición de números, las cuatro operaciones y propiedades (conmutativa, asociativa, distributiva)</li>
+                <li>Potenciación y radicación (propiedades)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Múltiplos, divisores y criterios de divisibilidad</li>
+                <li>Fracciones, decimales, equivalencias, operaciones con fracciones</li>
+                <li>Porcentajes (como fracción y decimal)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Monomios: operaciones y potencias; cuadrados y cubos de binomios</li>
+                <li>Traducción de lenguaje coloquial a simbólico y resolución de ecuaciones</li>
+                <li>Enteros, recta numérica, módulo, números opuestos</li>
+                <li>Ángulos: sistema sexagesimal, clasificación, bisectriz, ángulos entre paralelas</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year1')">Volver a materias de 1 Año</button>
+    </section>
+
+    <section id="year1-biologia" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+
+
+        BIOLOGIA DE PRIMER AÑO, NO SOY UNA IA SOY LUCAS MAGLIANI
+        <h2>Biología - 1 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Niveles de organización de la materia</li>
+                <li>Seres vivos: características, funciones vitales y funciones exclusivas</li>
+                <li>Células: unidad funcional, estructural y genética; tipos (procariota, eucariota animal y vegetal); orgánulos y funciones</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Biodiversidad: concepto, categorías taxonómicas, clasificación actual (dominios y reinos)</li>
+                <li>Seres humanos: reproducción y cambios físicos (órganos, caracteres primarios y secundarios)</li>
+                <li>Dominio Archaea y Dominio Bacteria (Eubacteria): características, nutrición, reproducción, ejemplos beneficiosos/perjudiciales</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Dominio Eukarya: reinos Fungi y Protista — características, nutrición y ejemplos</li>
+                <img src="reinos1.png" alt="reinos1.png" width="500" height="600">
+                 <img src="REINOS3.jpg" alt="REINOS3.jpg" width="500" height="600">
+                
+                <iframe width="615" height="615" src="https://www.youtube.com/embed/AjDZqKrlrcA?si=ptsdYGLMPnz7RFxW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <li>Ecosistema: biotopo/biocenosis, comunidad/población/especie/individuo, niveles tróficos, materia y energía, alteraciones</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year1')">Volver a materias de 1 Año</button>
+    </section>
+
+    <section id="year1-lengua" class="subject-section hidden">
+       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        LENGUA 1 AÑO
+        <h2>Lengua - 1 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Leer literatura</li>
+                <li>Formar parte de situaciones sociales de lectura</li>
+                <li>Relacionar textos con otros lenguajes artísticos</li>
+                <li>Leer textos literarios (docente, pares, personal choice)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Escribir como lector (texts from others, reviews)</li>
+                <li>Buscar información (criteria, accompanied reading, critical positioning, organize knowledge)</li>
+                <li>Resumir, organize expository texts</li>
+                <li>Dar cuenta (oral, written expositions)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Interactuar críticamente con medios (news, chronicles, compare media, analyze ads, produce texts)</li>
+                <li>Interactuar con instituciones (formal letters, read regulations)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year1')">Volver a materias de 1 Año</button>
+    </section>
+
+    <section id="year1-historia" class="subject-section hidden">
+        
+        
+
+
+
+
+
+
+
+
+
+
+        <h2>Historia - 1 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Historia como ciencia: definición, características, tiempo y espacio, causas y consecuencias, cambios y continuidades, periodización</li>
+                <li>Fuentes históricas: primarias y secundarias — valoración crítica</li>
+                <li>Prehistoria: Paleolítico, Neolítico, Edad de los Metales</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Cultura y civilización</li>
+                <li>Cercano Oriente: surgimiento de ciudades, Estados e Imperios</li>
+                <li>Estudio de caso: Egipto (geografía, Nilo, organización, legado)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Antigüedad clásica: Grecia (polis, Atenas, Esparta), democracia y comparación con democracia argentina; Guerras Médicas y Peloponeso; Alejandro Magno</li>
+                <li>Roma (monarquía, república, imperio), luchas internas, cristianismo y caída del Imperio Romano de Occidente</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year1')">Volver a materias de 1 Año</button>
+    </section>
+
+    <section id="year1-ingles" class="subject-section hidden">
+
+
+
+
+
+
+
+       
+
+
+
+
+
+
+
+
+
+       GLOBAL 1 AÑO 
+    <h2>Inglés - 1 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Communication (narratives, biographies, letters, dialogues, message interpretation)</li>
+                <li>Technology use (publicities, instructions, critical reflection on media)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Literary discourse (stories, myths, riddles, text analysis—theme, time, space, characters)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Textual dimension (vocabulary on personal, cultural topics; grammar like present simple, pronouns, adverbs)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year1')">Volver a materias de 1 Año</button>
+    </section>
+
+    <section id="year2" class="year-section hidden">
+        
+
+
+
+
+
+
+        <h2>Elige una materia para 2 Año</h2>
+        <button onclick="selectSubject('year2-matematicas', 'year2')">Matemáticas</button>
+        <button onclick="selectSubject('year2-biologia', 'year2')">Biología</button>
+        <button onclick="selectSubject('year2-lengua', 'year2')">Lengua</button>
+        <button onclick="selectSubject('year2-historia', 'year2')">Historia</button>
+        <button onclick="selectSubject('year2-ingles', 'year2')">Inglés</button>
+        <br>
+        <button class="back-btn" onclick="backToInicio()">Volver al inicio</button>
+    </section>
+
+    <section id="year2-matematicas" class="subject-section hidden">Ç
+
+
+
+
+        
+
+
+        MATEMATICAS 2 AÑO
+        
+
+ <h2>Matemáticas - 2 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Geometría y Magnitudes: Triángulos y cuadriláteros, cuerpos (prismas, antiprismas, pirámides, cilindros, conos, esferas, cuerpos arquimedeanos)</li>
+                <li>Lugar geométrico (circunferencia), unidades (longitud, superficie, volumen, capacidad, peso, ángulos), perímetro, área, volumen</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Números y Operaciones: Números enteros, racionales, noción de número irracional, notación científica</li>
+                <li>Introducción al Álgebra y al Estudio de Funciones: Funciones, función lineal, funciones de proporcionalidad inversa</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Ecuaciones de primer grado con una incógnita</li>
+                <li>Probabilidades y Estadística: Presentación de datos (tablas, gráficos), medidas de tendencia central (media, mediana, moda)</li>
+                <li>Introducción a la combinatoria, fenómenos/experimentos aleatorios, probabilidad</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year2')">Volver a materias de 2 Año</button>
+    </section>
+
+    <section id="year2-biologia" class="subject-section hidden">
+
+
+
+
+        BIOLOGIA 2 AÑO          
+        
+        
+
+
+
+
+
+
+
+
+        <h2>Biología - 2 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Evolución: origen y diversidad de las estructuras biológicas (teoría del ancestro común, selección natural, noción de especie)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>La célula: origen, estructura y funciones (explicaciones sobre origen de células, células procariotas/eucariotas, pluricelularidad, mitosis)</li>
+                <li>Reproducción (sexual: fundamentos, gametas, fecundación; asexual; estrategias K y r; reproducción humana: ciclo menstrual, ETS, tecnología reproductiva)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Mecanismos de la herencia (genética clásica: leyes de Mendel, teoría cromosómica, gen, alelo, dominancia, recesividad, fenotipo, genotipo, meiosis, variaciones heredables/no heredables)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year2')">Volver a materias de 2 Año</button>
+    </section>
+
+    <section id="year2-lengua" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+        <h2>Lengua - 2 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Literatura: Formar parte de situaciones sociales de lectura, leer corpus obligatorio, relacionar textos con otros lenguajes artísticos, seguir un género</li>
+                <li>Leer ensayos/análisis críticos, advertir regularidades en géneros</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Sistematizar rasgos de época, frecuentar nuevas prácticas</li>
+                <li>Estudio: Buscar/seleccionar/organizar información con autonomía, resumir textos explicativos, organizar información en cuadros/fichas</li>
+                <li>Exponer/explicar oralmente, escribir informes</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Profundizar en textos expositivo-explicativos, comunicar conocimientos a auditorios desconocidos</li>
+                <li>Formación Ciudadana: Interactuar críticamente con medios/instituciones, comentar/analizar temas polémicos</li>
+                <li>Leer/producir cartas formales, analizar discursos publicitarios, reconocer discursos normativo-jurídicos (reglamentos, leyes)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year2')">Volver a materias de 2 Año</button>
+    </section>
+
+    <section id="year2-historia" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <h2>Historia - 2 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>América y Europa: vínculos coloniales a partir del Siglo XV (sociedades originarias, condiciones productivas en Europa, sistema financiero, Reforma Protestante, Absolutismo, incorporación de América al capitalismo, debates sobre indígenas, encomenderos, comerciantes, mineros)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>La formación del mundo americano colonial (organización territorial, catástrofe demográfica, sistema económico colonial: minas, encomiendas, haciendas, redes sociales, Europa en transición al capitalismo, Gloriosa Revolución)</li>
+                <li>América y Europa en el contexto de formación del sistema capitalista (Revolución Industrial, condiciones de trabajo, Iluminismo, Revolución Francesa, economía periférica americana, reformas borbónicas)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Formación de los entramados socioculturales latinoamericanos (relaciones culturales asimétricas, multiculturalidad, redes sociales, circulación de personas/productos)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year2')">Volver a materias de 2 Año</button>
+    </section>
+
+    <section id="year2-ingles" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <h2>Inglés - 2 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Inglés y la Comunicación: Narración de textos breves, lectura de artículos, redacción de cartas/mails, lecturas narrativas/descriptivas/instructivas</li>
+                <li>Resolución de problemas, diálogos breves, interpretación de mensajes (intencionalidad, tiempo, espacio)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Inglés y el Uso de Recursos Tecnológicos: Elaboración de comerciales (organización, recursos gráficos/audiovisuales), comprensión de instrucciones para trabajos interdisciplinarios</li>
+                <li>Reflexión crítica sobre textos, análisis de información de medios masivos</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Inglés y el Discurso Literario: Elaboración de historias, esquemas para organizar ideas en textos literarios (leyendas, mitos, cuentos, fábulas)</li>
+                <li>Acercamiento a poesía, reconocimiento de tema/mensaje/personajes/localización en cuentos</li>
+                <li>Dimensiones: Contextual (situaciones comunicativas, temas, funciones, estrategias, macro-habilidades), Textual (léxico: vocabulario básico, gramática: Pasado Simple, should, could, comparativos, fonología: articulación, acentuación, ritmo, entonación)</li>
+            </ul>
+        </div>
+
+
+
+
+
+
+
+        <button class="back-btn" onclick="backToYear('year2')">Volver a materias de 2 Año</button>
+    </section>
+
+    <section id="year3" class="year-section hidden">
+        <h2>Elige una materia para 3 Año</h2>
+        <button onclick="selectSubject('year3-matematicas', 'year3')">Matemáticas</button>
+        <button onclick="selectSubject('year3-biologia', 'year3')">Biología</button>
+        <button onclick="selectSubject('year3-lengua', 'year3')">Lengua</button>
+        <button onclick="selectSubject('year3-historia', 'year3')">Historia</button>
+        <button onclick="selectSubject('year3-ingles', 'year3')">Inglés</button>
+        <br>
+        <button class="back-btn" onclick="backToInicio()">Volver al inicio</button>
+    </section>
+
+    <section id="year3-matematicas" class="subject-section hidden">
+        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <h2>Matemáticas - 3 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Geometría y Magnitudes (figuras planas, transformaciones, Teorema de Tales, semejantes, homotecias, trigonometría, medida)</li>
+                <li>Números y Operaciones (racionales, reales)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Álgebra y funciones (expresiones algebraicas, funciones, estudio, resolución ecuaciones/inecuaciones, sistemas lineales)</li>
+                <li>Probabilidades y Estadística (estadística descriptiva, combinatoria, probabilidad)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Funciones trigonométricas (seno, coseno, tangente, intersecciones, periodicidad, máximos/mínimos)</li>
+                <li>Resolución ecuaciones/inecuaciones (infinitas soluciones, módulos)</li>
+                <li>Sistemas ecuaciones lineales (métodos gráficos, sustitución, determinantes)</li>
+                <li>Probabilidades y estadística (análisis descriptivo, combinatoria, diagramas árbol, probabilidades condicionadas)</li>
+                <li>Matrices y transformaciones (suma, multiplicación, traslaciones, rotaciones)</li>
+                <li>Desplazamiento funciones, conversor unidades</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year3')">Volver a materias de 3 Año</button>
+    </section>
+
+    <section id="year3-biologia" class="subject-section hidden">
+       
+
+
+
+
+
+
+
+
+        
+
+
+
+
+        <h2>Biología - 3 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>La respuesta al medio (mecanismos de respuesta en nivel organismo, celular, comunicación entre sistemas biológicos)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>La regulación e integración de funciones (sistema nervioso, endócrino, homeostasis, desarrollo hormonal)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Del ADN al organismo (proteínas como moléculas ejecutoras, ADN como portador de información, síntesis de proteínas, mutaciones, variación genética, relación entre información genética y características físicas)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year3')">Volver a materias de 3 Año</button>
+    </section>
+
+    <section id="year3-lengua" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+
+        <h2>Lengua - 3 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Prácticas en literatura (situaciones sociales de lectura, leer corpus obligatorio, relacionar con arte, producir textos literarios, seguir autor)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>En estudio (buscar/selectar información, resumir, ampliar textos, escribir/exponer temas)</li>
+                <li>En formación ciudadana (debates, análisis crítico textos polémicos, producir textos orales/escritos, leer discursos jurídicos)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Evaluación redacción, gestión proceso escritura, estudios lectura, reflexión gramatical</li>
+                <li>Hablar en escuela, teoría transaccional, modelos composición escrita</li>
+                <li>Aprendizaje vía lectura/escritura, prácticas innovadoras evaluación, estrategias lectura, problemas ortografía, enseñanza gramática</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year3')">Volver a materias de 3 Año</button>
+    </section>
+
+    <section id="year3-historia" class="subject-section hidden">
+        
+
+
+
+
+
+
+
+
+
+        <h2>Historia - 3 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Crisis del orden colonial, guerras de independencia (crisis del pacto colonial, desintegración del Imperio Español)</li>
+                <li>Crisis del orden colonial (sociedad tardo-colonial, reformas borbónicas, revoluciones de independencia)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Cambios en estructura político-económica-social americana (fragmentaciones políticas, gravitación de formas estatales provinciales)</li>
+                <li>Cambios en Latinoamérica (consecuencias guerras, perfil económico-social, conflictos políticos, federalismo, Rosas)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Transformaciones en capitalismo (imperialismo, colonialismo, consolidación de sociedad capitalista, formación de imperios coloniales)</li>
+                <li>Transformaciones capitalismo (Segunda Revolución Industrial, cambios tecnológicos, tensiones sociales, vida urbana)</li>
+                <li>Organización de Argentina moderna (estados nacionales, inserción en economía mundial)</li>
+                <li>Argentina moderna (organización estado, guerras civiles, transición al capitalismo)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year3')">Volver a materias de 3 Año</button>
+    </section>
+
+    <section id="year3-ingles" class="subject-section hidden">
+       
+
+
+
+
+
+
+
+
+
+
+
+
+        <h2>Inglés - 3 Año</h2>
+        <button class="filter-btn" data-trim="1">Trimestre 1</button>
+        <button class="filter-btn" data-trim="2">Trimestre 2</button>
+        <button class="filter-btn" data-trim="3">Trimestre 3</button>
+        <button class="filter-btn" data-trim="all">Todos</button>
+        <div class="trim-div trimestre1">
+            <ul>
+                <li>Situaciones comunicativas (narración textos breves, lectura folletos/guias, redacción cartas/mails, lecturas comprensivas)</li>
+                <li>Temas interés general (espacios públicos, vocabulario web/medios, análisis literario)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre2">
+            <ul>
+                <li>Gramática (pasado continuo, while, contrastes pasado simple/continuo, imperativo, have to/don't have to, would like, condicionales 0/1, will/going to, comparativos/superlativos, presente perfecto, ever/never)</li>
+                <li>Fonología (articulación sonidos, acentuación, entonación)</li>
+            </ul>
+        </div>
+        <div class="trim-div trimestre3">
+            <ul>
+                <li>Enseñanza inglés, historia segundas lenguas, comparación español/inglés, propósitos 3er año, expectativas logro</li>
+                <li>Organización contenidos, enfoques didácticos (comunicativo, proyectos), evaluación (autoevaluación, instrumentos)</li>
+            </ul>
+        </div>
+        <button class="back-btn" onclick="backToYear('year3')">Volver a materias de 3 Año</button>
+    </section>
+
+    <script>
+        function selectYear(yearId) {
+            document.getElementById('inicio').style.display = 'none';
+            document.querySelectorAll('.year-section').forEach(s => s.style.display = 'none');
+            document.getElementById(yearId).style.display = 'block';
+        }
+
+        function selectSubject(subId, yearId) {
+            document.getElementById(yearId).style.display = 'none';
+            document.querySelectorAll('.subject-section').forEach(s => s.style.display = 'none');
+            document.getElementById(subId).style.display = 'block';
+        }
+
+        function backToYear(yearId) {
+            document.querySelectorAll('.subject-section').forEach(s => s.style.display = 'none');
+            document.getElementById(yearId).style.display = 'block';
+        }
+
+        function backToInicio() {
+            document.querySelectorAll('.year-section').forEach(s => s.style.display = 'none');
+            document.querySelectorAll('.subject-section').forEach(s => s.style.display = 'none');
+            document.getElementById('inicio').style.display = 'block';
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const trim = btn.dataset.trim;
+                const section = btn.closest('section');
+                section.querySelectorAll('.trim-div').forEach(div => {
+                    if (trim === 'all' || div.classList.contains(`trimestre${trim}`)) {
+                        div.style.display = 'block';
+                    } else {
+                        div.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
